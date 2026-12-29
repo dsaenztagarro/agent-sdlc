@@ -9,12 +9,12 @@ Instructions for AI agents working on this codebase. This file holds only what a
 | when you are… | load | how it fires |
 |---|---|---|
 | writing or changing a test, or building a component that holds state | `.claude/rules/testing.md` | opening a file its `paths:` names, which you fill |
-| planning multi-ticket work, or building, reviewing, closing or releasing its tickets | the `sdlc` plugin: `/sdlc:plan`, `/sdlc:build`, `/sdlc:review`, `/sdlc:close`, `/sdlc:release`, `/sdlc:roadmap` | invoke it |
-| stopping, resuming, or taking new scope on near-ready work | `/sdlc:pause`, `/sdlc:resume`, `/sdlc:amend` | invoke it |
+| planning multi-ticket work, or building, reviewing, closing or releasing its tickets | the `lean` plugin: `/lean:plan`, `/lean:run`, `/lean:review`, `/lean:close`, `/lean:release`, `/lean:roadmap` | a person types the command, so name it and never start it |
+| stopping, resuming, or taking new scope on near-ready work | `/lean:pause`, `/lean:resume`, `/lean:amend` | a person types the command, so name it |
 | handing a design to Claude Design, or reading one back | the `ds` plugin: `/ds:handoff` | invoke it |
-| raising a workflow improvement upstream | `/sdlc:template-feedback` | invoke it |
+| raising a workflow improvement upstream | `/lean:template-feedback` | invoke it |
 
-The plugins are installed once per machine from the `dsaenztagarro` marketplace, never copied into a project. Without them, follow [the pipeline's contract](https://github.com/dsaenztagarro/claude-plugins/blob/master/plugins/sdlc/README.md#the-contract-by-hand) by hand: what each step reads, and what it leaves where.
+The plugins are installed once per machine from the `dsaenz` marketplace, never copied into a project. Without them, follow [the pipeline's contract](https://github.com/dsaenztagarro/claude-plugins/blob/master/plugins/lean/README.md#the-contract-by-hand) by hand: what each step reads, and what it leaves where.
 
 A path-scoped rule fires only when a matching file is read, so a rule that must hold before any file is opened stays in this file.
 

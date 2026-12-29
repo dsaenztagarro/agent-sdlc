@@ -1,6 +1,6 @@
 # agent-sdlc
 
-A project template for building software with coding agents, and the rules the [`sdlc` and `ds` plugins](https://github.com/dsaenztagarro/claude-plugins) read from it.
+A project template for building software with coding agents, and the rules the [`lean` and `ds` plugins](https://github.com/dsaenztagarro/claude-plugins) read from it.
 
 The template gives an agent one set of rules to read (`AGENTS.md`), a bounded place for decisions (`docs/adr/`), a delivery loop that runs on the issue tracker, and the **Claude Design** step that produces a UI's design before anyone builds it.
 Use it as a GitHub template, fill the `<!-- FILL: … -->` placeholders in `AGENTS.md`, and install the plugins once per machine.
@@ -9,12 +9,12 @@ Use it as a GitHub template, fill the `<!-- FILL: … -->` placeholders in `AGEN
 
 ## The plugins
 
-Installed once per machine from the [`dsaenztagarro` marketplace](https://github.com/dsaenztagarro/claude-plugins), never copied into a project: every project on the machine reads the same copy, and `claude plugin update` moves them all.
+Installed once per machine from the [`dsaenz` marketplace](https://github.com/dsaenztagarro/claude-plugins), never copied into a project: every project on the machine reads the same copy, and `claude plugin update` moves them all.
 
 ```bash
 claude plugin marketplace add dsaenztagarro/claude-plugins
-claude plugin install sdlc@dsaenztagarro    # the delivery pipeline on the issue tracker
-claude plugin install ds@dsaenztagarro      # the Claude Design handoff, for a UI whose colours the product owns
+claude plugin install lean@dsaenz    # the delivery pipeline on the issue tracker
+claude plugin install ds@dsaenz      # the Claude Design handoff, for a UI whose colours the product owns
 ```
 
 ## The workflow at a glance
