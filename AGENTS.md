@@ -20,7 +20,7 @@ A path-scoped rule fires only when a matching file is read, so a rule that must 
 
 ## Improving this workflow
 
-This project runs on the [agent-sdlc](https://github.com/dsaenztagarro/agent-sdlc) template. A reusable, project-agnostic improvement to the workflow itself goes upstream through `/sdlc:template-feedback`, as one checklist item on the open feedback issue of [claude-plugins](https://github.com/dsaenztagarro/claude-plugins); a project-specific rule stays here.
+This project runs on the [agent-sdlc](https://github.com/dsaenztagarro/agent-sdlc) template. A reusable, project-agnostic improvement to the workflow itself goes upstream through `/lean:template-feedback`, as one checklist item on the open feedback issue of [claude-plugins](https://github.com/dsaenztagarro/claude-plugins); a project-specific rule stays here.
 
 ## Project Overview
 
